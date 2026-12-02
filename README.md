@@ -137,15 +137,15 @@ The analysis generates the following tables and figures:
 | Table 3 | Sex-specific adjusted odds ratios, ratio of odds ratios, and interaction test |
 | Table 4 | Sensitivity analysis for missing household income |
 | Figure 1 | Survey-weighted prevalence of frequent mental distress by current e-cigarette use status |
-| Figure 2 | Crude and adjusted odds ratios with 95% confidence intervals |
-| Figure 3 | Sex-specific adjusted odds ratios with 95% confidence intervals |
-| Figure 4 | Sensitivity analysis illustrating the impact of sample restriction and income adjustment |
-| Cook's distance plot | Exploratory assessment of potentially influential observations |
+| Figure 2 | Cook's distance plot: Exploratory assessment of potentially influential observations |
+| Figure 3 | Crude and adjusted odds ratios with 95% confidence intervals |
+| Figure 4 | Sex-specific adjusted odds ratios with 95% confidence intervals |
+| Figure 5 | Sensitivity analysis illustrating the impact of sample restriction and income adjustment |
 | Sample selection results | Number of observations remaining and excluded at each eligibility stage |
 | Missing data results | Frequency and percentage of missing observations for each analytical variable |
 | Regression diagnostics | Model convergence, sparse data assessment, GVIFs, linearity testing, and influential observation screening |
 
-The knitted Markdown report contains the analytical code, statistical outputs, figures, and corresponding interpretations.
+The knitted Markdown report contains the analytical code, statistical outputs, tables, and corresponding interpretations. Figures can be found in the FINALADA_files folder.
 
 ## Summary of Findings
 

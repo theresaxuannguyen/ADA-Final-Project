@@ -219,7 +219,6 @@ All data cleaning, variable recoding, statistical analyses, and figure generatio
 
 GitHub is used to make the analytical code, results, and supporting documentation accessible and to support version control. The R Markdown source file allows the analysis to be reproduced using the original public-use dataset, while the knitted Markdown report allows readers to review the results without independently executing the code.
 
-The R version, operating system, and package versions used for the final analysis can be documented using `sessionInfo()`.
 
 ## Author
 

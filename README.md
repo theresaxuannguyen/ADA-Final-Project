@@ -20,8 +20,6 @@ This study uses an observational, cross-sectional study design. All regression m
 |---|---|
 | `FINALPROJECTADA.Rmd` | Complete analytical code, including data preparation, variable recoding, sample selection, descriptive statistics, logistic regression, assumption testing, effect modification, and sensitivity analysis |
 | `FINALPROJECTADA.md` | Knitted Markdown report containing the analytical code, statistical outputs, tables, figures, and interpretations |
-| `FINALPROJECTADA_files/` | Supporting figures generated during the knitting process |
-| `output/` | Exported tables, figures, sample selection counts, and statistical results |
 | `README.md` | Project description, data documentation, analytical workflow, and reproducibility instructions |
 
 The original BRFSS public-use dataset (`LLCP2025.XPT`) can be downloaded directly from the CDC. The original dataset remains unchanged throughout the analysis, with all data cleaning and variable recoding performed within R.
